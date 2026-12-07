@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 15px; color: #292b29; background: #f6f6f3; line-height: 1.5; }
+.container { max-width: 1030px; margin: auto; padding: 0 24px; }
+header { background: #fff; border-bottom: 1px solid #deded8; }
+.header-inner { min-height: 65px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+a { color: #395c44; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.brand { font-size: 22px; color: #283c2d; font-weight: bold; }
+nav { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+nav a { color: #555; padding: 21px 0; border-bottom: 2px solid transparent; }
+nav a.active { color: #395c44; border-color: #395c44; }
+main.container { padding-top: 30px; padding-bottom: 35px; min-height: 75vh; }
+h1 { margin: 0 0 20px; font-size: 30px; line-height: 1.25; }
+h2 { font-size: 19px; margin: 0 0 14px; }
+h3 { font-size: 15px; margin: 22px 0 6px; }
+.panel, .quick-search { background: white; border: 1px solid #deded8; border-radius: 6px; padding: 20px; margin-bottom: 20px; }
+.quick-search { max-width: 100%; }
+.inline { display: flex; gap: 10px; max-width: 520px; align-items: center; margin-top: 6px; }
+.inline input { flex: 1; min-width: 0; }
+.filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 16px; }
+label { font-size: 13px; font-weight: 600; display: block; }
+input:not([type=checkbox]):not([type=hidden]), select { display: block; width: 100%; margin-top: 5px; background: #fff; border: 1px solid #cccfc9; border-radius: 4px; padding: 9px 10px; font: inherit; color: #292b29; min-height: 40px; }
+.inline input:not([type=hidden]) { margin-top: 0; }
+input:focus, select:focus { outline: 2px solid #a1b5a4; outline-offset: 1px; }
+button, .secondary { display: inline-block; font: inherit; border: 1px solid #395c44; padding: 9px 16px; border-radius: 4px; background: #395c44; color: #fff; cursor: pointer; white-space: nowrap; }
+button:hover { background: #2b4835; }
+.secondary { background: #fff; border-color: #ccd0c9; color: #395c44; }
+.secondary:hover { background: #f0f3ee; text-decoration: none; }
+.actions { display: flex; gap: 10px; margin-top: 18px; }
+.checks { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 16px; }
+.checks label { font-weight: normal; }
+.checks input { accent-color: #395c44; }
+.list-heading { display: flex; justify-content: space-between; align-items: baseline; margin-top: 28px; gap: 10px; }
+.list-heading span, .muted { color: #666b64; font-size: 14px; }
+.table-wrap { overflow-x: auto; border: 1px solid #deded8; border-radius: 5px; background: white; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 11px 15px; border-bottom: 1px solid #e8e9e4; }
+th { background: #eeefe9; font-size: 13px; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: #f6f8f4; }
+.name-link { font-weight: bold; }
+.pagination { display: flex; justify-content: center; align-items: center; gap: 15px; margin-top: 18px; }
+.error { border: 1px solid #e5c4c0; background: #fff1ef; color: #8d3931; padding: 12px 15px; border-radius: 4px; }
+.back { display: inline-block; margin-bottom: 14px; }
+.detail dl { display: grid; grid-template-columns: 180px 1fr; margin: 0; gap: 0; }
+dt, dd { border-bottom: 1px solid #ecece8; padding: 9px 0; margin: 0; }
+dt { font-weight: 600; color: #565b54; }
+.description { white-space: pre-line; margin: 0; overflow-wrap: anywhere; }
+footer.container { font-size: 13px; color: #666; padding-top: 15px; padding-bottom: 22px; border-top: 1px solid #deded8; }
+@media (max-width: 800px) { .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .container { padding-left: 15px; padding-right: 15px; } .header-inner { align-items: flex-start; flex-direction: column; gap: 0; padding-top: 12px; } nav { gap: 15px; } nav a { padding: 10px 0; font-size: 13px; } .filters { grid-template-columns: 1fr; } .panel, .quick-search { padding: 15px; } .detail dl { grid-template-columns: 125px 1fr; } th, td { padding: 9px 11px; } }
